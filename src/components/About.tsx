@@ -10,7 +10,7 @@ const About = () => {
     },
     {
       icon: <Briefcase className="w-5 h-5" />,
-      year: "2023",
+      year: "2022",
       title: "Primeiro Emprego Tech",
       description: "Entrei para uma startup como desenvolvedor júnior"
     },
